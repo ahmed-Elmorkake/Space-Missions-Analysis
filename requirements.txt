@@ -1,3 +1,6 @@
-pandas
-plotly
-streamlitgit
+pandas 
+numpy 
+seaborn 
+plotly 
+matplotlib
+streamlit 
